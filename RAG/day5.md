@@ -145,8 +145,15 @@ except Exception as e:
 ### 复杂AI应用的核心挑战
 
 * 状态丢失： 如何在漫长的交互中保持上下文
+
 * 长期记忆：如何让智能体跨会话学习和记忆
+
+  ![](./14.png)
+
+  ![](./15.png)
+
 * 执行中断：任务失败或重启后如何恢复
+
 * 可维护性：如何构建清晰、可拓展的数据流
 
 ### 四大核心能力
@@ -477,7 +484,7 @@ for node in ["auto_approve","auto_reject","approve","reject","flag"]:
 #编译 (使用SQLite checkpoint)，配置checkpointer,实现工作流状态的断点续传和历史回溯能力
 checkpointer=SqliteSaver(sqlite3.connect("content_review.db",check_same_thread=False))
 #传入checkpointer 后，agent 的每一步执行都会自动保存状态快照
-agent.app=agent_grapn.compile(checkpointer=checkpointer)
+agent.app=agent_graph.compile(checkpointer=checkpointer)
 display_graph(agent_graph)
     
 

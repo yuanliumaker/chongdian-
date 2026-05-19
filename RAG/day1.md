@@ -125,6 +125,8 @@ python中有许多pdf解析器集成。有些是简单且相对较低的，有�
 
  * Unstructured 解析pdf 的有三种策略：hi-res等
 
+   ![](./13.png)
+
  * Unstructured解析markdown两种模式:
 
    * element:将markdown解析为结构化元素(标题、段落、列表等)，每个元素都带有元数据，如类型，层级关系等
